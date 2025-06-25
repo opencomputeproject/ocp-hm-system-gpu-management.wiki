@@ -13,13 +13,13 @@ This workstream is part of the [OCP Hardware Management Project](https://www.ope
 
 # Workstream Leadership
 [Hari Ramachandran](mailto:harira@microsoft.com) (Microsoft)
-[John Leung](mailto: john.leung@ocproject.net) (Intel)
+[John Leung](mailto:john.leung@ocproject.net) (Intel)
 
 # Get Involved
 
 Workstream meets ...
 
-Please join the [meeting](https://opencompute-org.zoom.us/j/88457008756?pwd=B1xywpEYGLhdTFw87tqI7S9NsHCW3b.1)
+Please join the meeting at https://opencompute-org.zoom.us/j/88457008756?pwd=B1xywpEYGLhdTFw87tqI7S9NsHCW3b.1
 
 Subscribe to our [Calendar](https://ocp-all.groups.io/g/ocp-system-gpu-mgmt/calendar)
 
@@ -29,16 +29,16 @@ Participate in the discussion, mailing list:
 
 o Post: [ocp-system-gpu-mgmt@OCP-All.groups.io](mailto:ocp-system-gpu-mgmt@OCP-All.groups.io)
 
-o Subscribe: [ocp-system-gpu-mgmt+subscribe@OCP-All.groups.io](mailto:ocp-diag-debug%2Bsubscribe@OCP-All.groups.io)
+o Subscribe: [ocp-system-gpu-mgmt+subscribe@OCP-All.groups.io](mailto:ocp-system-gpu-mgmt+subscribe@OCP-All.groups.io)
 
-o Unsubscribe: [ocp-diag-debug+unsubscribe@OCP-All.groups.io](mailto:ocp-diag-debug%2Bunsubscribe@OCP-All.groups.io)
+o Unsubscribe: [ocp-system-gpu-mgmt+unsubscribe@OCP-All.groups.io](mailto:ocp-system-gpu-mgmt+unsubscribe@OCP-All.groups.io)
 
 # Review and provide Feedback
 Provide feedback and comments to working documents
 
 Links to OCP DC D&D Shared Drive
 
-[WIP Documents at DC D&D Shared Drive](https://drive.google.com/drive/folders/0AEXqMxFR-3b9Uk9PVA)
+[Shared Drive for workstream](https://drive.google.com/drive/folders/0AGQ-nM7-OPIYUk9PVA)
 
 # Presentations & Other Documents
 
