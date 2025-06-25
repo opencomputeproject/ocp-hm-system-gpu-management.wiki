@@ -30,18 +30,13 @@ This workstream is part of the [OCP Hardware Management Project](https://www.ope
 
 # Get Involved
 
-Workstream meets ...
+* Attend the workstream meetings - [calendar](https://ocp-all.groups.io/g/ocp-system-gpu-mgmt/calendar)
+    * Zoom meeting link - https://opencompute-org.zoom.us/j/88457008756?pwd=B1xywpEYGLhdTFw87tqI7S9NsHCW3b.1
 
-Please join the meeting at https://opencompute-org.zoom.us/j/88457008756?pwd=B1xywpEYGLhdTFw87tqI7S9NsHCW3b.1
-
-Subscribe to our [Calendar](https://ocp-all.groups.io/g/ocp-system-gpu-mgmt/calendar)
-
-# Mailing List
-
-Participate in the discussion on the mailing list: 
-* Post: [ocp-system-gpu-mgmt@OCP-All.groups.io](mailto:ocp-system-gpu-mgmt@OCP-All.groups.io)
-* Subscribe: [ocp-system-gpu-mgmt+subscribe@OCP-All.groups.io](mailto:ocp-system-gpu-mgmt+subscribe@OCP-All.groups.io)
-* Unsubscribe: [ocp-system-gpu-mgmt+unsubscribe@OCP-All.groups.io](mailto:ocp-system-gpu-mgmt+unsubscribe@OCP-All.groups.io)
+* Participate in the discussion on the mailing list: 
+    * Post: [ocp-system-gpu-mgmt@OCP-All.groups.io](mailto:ocp-system-gpu-mgmt@OCP-All.groups.io)
+    * Subscribe: [ocp-system-gpu-mgmt+subscribe@OCP-All.groups.io](mailto:ocp-system-gpu-mgmt+subscribe@OCP-All.groups.io)
+    * Unsubscribe: [ocp-system-gpu-mgmt+unsubscribe@OCP-All.groups.io](mailto:ocp-system-gpu-mgmt+unsubscribe@OCP-All.groups.io)
 
 # Presentations & Other Documents
 
