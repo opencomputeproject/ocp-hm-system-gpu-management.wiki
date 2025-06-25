@@ -8,12 +8,25 @@ Welcome to the System GPU Management Workstream.
 
 This workstream is part of the [OCP Hardware Management Project](https://www.opencompute.org/projects/hardware-management). This workstream is open to the public and we welcome all those who would like to be involved.
 
-# Charter
-
-
 # Workstream Leadership
-[Hari Ramachandran](mailto:harira@microsoft.com) (Microsoft)
-[John Leung](mailto:john.leung@ocproject.net) (Intel)
+* [Hari Ramachandran](mailto:harira@microsoft.com) (Microsoft)
+* [John Leung](mailto:john.leung@ocproject.net) (Intel)
+
+# Charter (approved April 2025)
+
+## Scope
+* Specify and prescribe Redfish system manageability for platforms with GPUs
+* Focus of standardization across the industry
+
+## Deliverables
+* A System GPU Profile which
+   * Can reference the HyperScale GPU Profile 
+   * Should extend from the baseline profile and the Redfish service profile
+* Provide guidance on the behavior of the Redfish model to ensure interoperability
+
+## Other Activities
+* Repository of GPU mgmt issues from the community
+* Collaborate closely with HyperScale GPU Management to establish Redfish standards for telemetry, firmware updates, and RAS
 
 # Get Involved
 
@@ -25,21 +38,16 @@ Subscribe to our [Calendar](https://ocp-all.groups.io/g/ocp-system-gpu-mgmt/cale
 
 # Mailing List
 
-Participate in the discussion, mailing list: 
-
-o Post: [ocp-system-gpu-mgmt@OCP-All.groups.io](mailto:ocp-system-gpu-mgmt@OCP-All.groups.io)
-
-o Subscribe: [ocp-system-gpu-mgmt+subscribe@OCP-All.groups.io](mailto:ocp-system-gpu-mgmt+subscribe@OCP-All.groups.io)
-
-o Unsubscribe: [ocp-system-gpu-mgmt+unsubscribe@OCP-All.groups.io](mailto:ocp-system-gpu-mgmt+unsubscribe@OCP-All.groups.io)
-
-# Review and provide Feedback
-Provide feedback and comments to working documents
-
-Links to OCP DC D&D Shared Drive
-
-[Shared Drive for workstream](https://drive.google.com/drive/folders/0AGQ-nM7-OPIYUk9PVA)
+Participate in the discussion on the mailing list: 
+* Post: [ocp-system-gpu-mgmt@OCP-All.groups.io](mailto:ocp-system-gpu-mgmt@OCP-All.groups.io)
+* Subscribe: [ocp-system-gpu-mgmt+subscribe@OCP-All.groups.io](mailto:ocp-system-gpu-mgmt+subscribe@OCP-All.groups.io)
+* Unsubscribe: [ocp-system-gpu-mgmt+unsubscribe@OCP-All.groups.io](mailto:ocp-system-gpu-mgmt+unsubscribe@OCP-All.groups.io)
 
 # Presentations & Other Documents
+
+Working Documents
+* TBD
+
+[Shared Drive for workstream collateral](https://drive.google.com/drive/folders/0AGQ-nM7-OPIYUk9PVA)
 
 # Past Meeting Recordings
