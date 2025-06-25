@@ -1,0 +1,45 @@
+# Disclaimer
+
+Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the OCP [OCP Policies](https://www.opencompute.org/about/ocp-policies/) page. If you have any questions please contact OCP.
+
+# Welcome
+
+Welcome to the System GPU Management Workstream. 
+
+This workstream is part of the [OCP Hardware Management Project](https://www.opencompute.org/projects/hardware-management). This workstream is open to the public and we welcome all those who would like to be involved.
+
+# Charter
+
+
+# Workstream Leadership
+[Hari Ramachandran](mailto:harira@microsoft.com) (Microsoft)
+[John Leung](mailto: john.leung@ocproject.net) (Intel)
+
+# Get Involved
+
+Workstream meets ...
+
+Please join the [meeting](https://opencompute-org.zoom.us/j/88457008756?pwd=B1xywpEYGLhdTFw87tqI7S9NsHCW3b.1)
+
+Subscribe to our [Calendar](https://ocp-all.groups.io/g/ocp-system-gpu-mgmt/calendar)
+
+# Mailing List
+
+Participate in the discussion, mailing list: 
+
+o Post: [ocp-system-gpu-mgmt@OCP-All.groups.io](mailto:ocp-system-gpu-mgmt@OCP-All.groups.io)
+
+o Subscribe: [ocp-system-gpu-mgmt+subscribe@OCP-All.groups.io](mailto:ocp-diag-debug%2Bsubscribe@OCP-All.groups.io)
+
+o Unsubscribe: [ocp-diag-debug+unsubscribe@OCP-All.groups.io](mailto:ocp-diag-debug%2Bunsubscribe@OCP-All.groups.io)
+
+# Review and provide Feedback
+Provide feedback and comments to working documents
+
+Links to OCP DC D&D Shared Drive
+
+[WIP Documents at DC D&D Shared Drive](https://drive.google.com/drive/folders/0AEXqMxFR-3b9Uk9PVA)
+
+# Presentations & Other Documents
+
+# Past Meeting Recordings
