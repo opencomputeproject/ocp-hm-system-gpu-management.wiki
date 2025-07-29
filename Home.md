@@ -15,16 +15,18 @@ This workstream is part of the [OCP Hardware Management Project](https://www.ope
 # Charter (approved April 2025)
 
 ## Scope
-* Specify and prescribe Redfish system manageability for platforms with GPUs
-* Focus of standardization across the industry
+* Define and standardize Redfish-based system manageability for platforms with GPUs.
+* Drive industry-wide alignment through open collaboration and specification convergence.
+* Leverage outputs from the CLA GPU Management WG to accelerate standardization within the System GPU Management WS.
+* Focus initially on Redfish, with future expansion to include PLDM-based manageability.
 
-## Deliverables
+## Deliverables (changes have been proposed)
 * A System GPU Profile which
    * Can reference the HyperScale GPU Profile 
    * Should extend from the baseline profile and the Redfish service profile
 * Provide guidance on the behavior of the Redfish model to ensure interoperability
 
-## Other Activities
+## Other Activities (changes have been proposed)
 * Repository of GPU mgmt issues from the community
 * Collaborate closely with HyperScale GPU Management to establish Redfish standards for telemetry, firmware updates, and RAS
 
