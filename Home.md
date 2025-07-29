@@ -12,7 +12,7 @@ This workstream is part of the [OCP Hardware Management Project](https://www.ope
 * [Hari Ramachandran](mailto:harira@microsoft.com) (Microsoft)
 * [John Leung](mailto:john.leung@ocproject.net) (Intel)
 
-# Charter (approved April 2025)
+# Charter (approved July 2025)
 
 ## Scope
 * Define and standardize Redfish-based system manageability for platforms with GPUs.
