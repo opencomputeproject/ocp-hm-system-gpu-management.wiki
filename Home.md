@@ -40,7 +40,7 @@ This workstream is part of the [OCP Hardware Management Project](https://www.ope
     * Subscribe: send mail to ocp-system-gpu-mgmt+subscribe@OCP-All.groups.io
     * Unsubscribe: send mail to ocp-system-gpu-mgmt+unsubscribe@OCP-All.groups.io
 
-* [Shared Drive](https://drive.google.com/drive/folders/0AGQ-nM7-OPIYUk9PVA) for workstream collateral
+* [Shared Drive](https://drive.google.com/drive/folders/1fKGBeS1c74wOH9bjZdr6cvwnFih9lDww) for workstream collateral
 
 # Presentations & Other Documents
 
