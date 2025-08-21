@@ -32,8 +32,10 @@ This workstream is part of the [OCP Hardware Management Project](https://www.ope
 
 # Get Involved
 
-* Attend the workstream meetings - [calendar](https://ocp-all.groups.io/g/ocp-system-gpu-mgmt/calendar)
+* Attend the workstream meetings
+    * [Calendar](https://ocp-all.groups.io/g/ocp-system-gpu-mgmt/calendar)
     * Zoom meeting link - https://opencompute-org.zoom.us/j/88457008756?pwd=B1xywpEYGLhdTFw87tqI7S9NsHCW3b.1
+    * [Agenda and Minutes](https://docs.google.com/document/d/1FiGwwh6C9jspWVI69tNYhUpJBRzfavfJn7_gMnb1PGY)
 
 * Participate in the discussion on the mailing list: 
     * Post: send mail to ocp-system-gpu-mgmt@OCP-All.groups.io
