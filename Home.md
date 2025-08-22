@@ -50,3 +50,4 @@ Working Documents
 * TBD
 
 # Past Meeting Recordings
+* Aug 19, 2025 [Recording](https://drive.google.com/file/d/1xiItoXjkNPtokzsNXvIPgYfWdl6Jhq-Q), [Charter presentation](https://drive.google.com/file/d/1vwNvvwtzItDk5yJ7cXvShbBB3iuTNq5Q)
