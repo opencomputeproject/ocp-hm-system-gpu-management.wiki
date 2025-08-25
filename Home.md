@@ -1,6 +1,6 @@
 # Disclaimer
 
-Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the OCP [OCP Policies](https://www.opencompute.org/about/ocp-policies/) page. If you have any questions please contact OCP.
+Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the [OCP Policies](https://www.opencompute.org/about/ocp-policies/) page. If you have any questions please contact OCP.
 
 # Welcome
 
@@ -14,19 +14,19 @@ This workstream is part of the [OCP Hardware Management Project](https://www.ope
 
 # Charter
 
-## Scope (approved July 2025)
+## Scope
 * Define and standardize Redfish-based system manageability for platforms with GPUs.
 * Drive industry-wide alignment through open collaboration and specification convergence.
 * Leverage outputs from the CLA GPU Management WG to accelerate standardization within the System GPU Management WS.
 * Focus initially on Redfish, with future expansion to include PLDM-based manageability.
 
-## Deliverables (approved April 2025; changes have been proposed)
+## Deliverables
 * A System GPU Profile which
    * Can reference the HyperScale GPU Profile 
    * Should extend from the baseline profile and the Redfish service profile
 * Provide guidance on the behavior of the Redfish model to ensure interoperability
 
-## Other Activities (approved April 2025; changes have been proposed)
+## Other Activities
 * Repository of GPU mgmt issues from the community
 * Collaborate closely with HyperScale GPU Management to establish Redfish standards for telemetry, firmware updates, and RAS
 
@@ -47,7 +47,7 @@ This workstream is part of the [OCP Hardware Management Project](https://www.ope
 # Presentations & Other Documents
 
 Working Documents
-* TBD
+* [Proposed Deliverable and Other Activities](https://drive.google.com/file/d/1vwNvvwtzItDk5yJ7cXvShbBB3iuTNq5Q)
 
 # Past Meeting Recordings
 * Aug 19, 2025 [Recording](https://drive.google.com/file/d/1xiItoXjkNPtokzsNXvIPgYfWdl6Jhq-Q), [Charter presentation](https://drive.google.com/file/d/1vwNvvwtzItDk5yJ7cXvShbBB3iuTNq5Q)
