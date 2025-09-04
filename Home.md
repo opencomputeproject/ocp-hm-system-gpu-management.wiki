@@ -9,7 +9,7 @@ This is the WIKI for the System GPU Management Workstream. This workstream is op
 This workstream is part of the [OCP Hardware Management Project](https://www.opencompute.org/projects/hardware-management). 
 
 # Workstream Leadership
-* [Hari Ramachandran](mailto:harira@microsoft.com) (Microsoft)
+* [Hari Ramachandran](mailto:hari.ramachandran@ocproject.net) (Microsoft)
 * [John Leung](mailto:john.leung@ocproject.net) (Intel)
 
 # Charter
