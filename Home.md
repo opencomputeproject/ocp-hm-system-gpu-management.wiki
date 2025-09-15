@@ -51,3 +51,4 @@ Working Documents
 
 # Past Meeting Recordings
 * Aug 19, 2025 [Recording](https://drive.google.com/file/d/1xiItoXjkNPtokzsNXvIPgYfWdl6Jhq-Q), [Charter presentation](https://drive.google.com/file/d/1vwNvvwtzItDk5yJ7cXvShbBB3iuTNq5Q)
+* Sept 12, 2025 [Recording](https://drive.google.com/file/d/1RYebrRPJlF23fEY54BkiCWsYaicSNC4-)
