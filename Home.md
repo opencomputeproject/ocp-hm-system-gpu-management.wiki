@@ -50,5 +50,6 @@ Working Documents
 * [Proposed Deliverable and Other Activities](https://drive.google.com/file/d/1vwNvvwtzItDk5yJ7cXvShbBB3iuTNq5Q)
 
 # Past Meeting Recordings
-* Aug 19, 2025 [Recording](https://drive.google.com/file/d/1xiItoXjkNPtokzsNXvIPgYfWdl6Jhq-Q), [Charter presentation](https://drive.google.com/file/d/1vwNvvwtzItDk5yJ7cXvShbBB3iuTNq5Q)
-* Sept 12, 2025 [Recording](https://drive.google.com/file/d/1RYebrRPJlF23fEY54BkiCWsYaicSNC4-)
+* Aug 21, 2025 [Recording](https://drive.google.com/file/d/1xiItoXjkNPtokzsNXvIPgYfWdl6Jhq-Q), [Charter presentation](https://drive.google.com/file/d/1vwNvvwtzItDk5yJ7cXvShbBB3iuTNq5Q)
+* Aug 28, 2025 [Recording](https://drive.google.com/file/d/1R_LDwvk2_OXMn3Z3yLumNY3BQJtFtXw2)
+* Sep 12, 2025 [Recording](https://drive.google.com/file/d/1RYebrRPJlF23fEY54BkiCWsYaicSNC4-)
