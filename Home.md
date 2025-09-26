@@ -50,7 +50,9 @@ This workstream is part of the [OCP Hardware Management Project](https://www.ope
 
 Working Documents
 * [GPU Profile v1.0](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/tree/master/gpu)
-* [System GPU Management Specification v0.1 (draft)](https://github.com/opencomputeproject/ocp-hm-system-gpu-management/blob/spec/docs/System_GPU_Specification_v0.1.md)
+    * Submit an issue, by clicking the 'Issues' button at the top left.  On the Issues page, click the "New Issue" button on the to right.
+* [System GPU Management Specification v0.1 (pull request)](https://github.com/opencomputeproject/ocp-hm-system-gpu-management/pull/31/files)
+    * Add comments in the 'Conversation' tab or 'Files Changed' tab.  In the 'Files Changed' display, click the "+" on the line where you want to insert a comment.
 
 # Past Meeting Recordings
 * Sep 26, 2025 [Recording](https://drive.google.com/file/d/1PLXY-dGmoPN9QTFe9m-AOrRrSL9HnxCU)
