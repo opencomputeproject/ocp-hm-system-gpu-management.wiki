@@ -21,6 +21,7 @@ This workstream is part of the [OCP Hardware Management Project](https://www.ope
 * Focus initially on Redfish, with future expansion to include PLDM-based manageability.
 
 ## Deliverables
+* A System GPU Management Specification
 * A System GPU Profile which
    * Can reference the HyperScale GPU Profile 
    * Should extend from the baseline profile and the Redfish service profile
@@ -33,23 +34,27 @@ This workstream is part of the [OCP Hardware Management Project](https://www.ope
 # Get Involved
 
 * Attend the workstream meetings
-    * [Calendar](https://ocp-all.groups.io/g/ocp-system-gpu-mgmt/calendar)
+    * [Calendar](https://ocp-all.groups.io/g/ocp-system-gpu-mgmt/calendar) - bi-weekly, Friday 11am PT
     * Zoom meeting link - https://opencompute-org.zoom.us/j/88457008756?pwd=B1xywpEYGLhdTFw87tqI7S9NsHCW3b.1
     * [Agenda and Minutes](https://docs.google.com/document/d/1FiGwwh6C9jspWVI69tNYhUpJBRzfavfJn7_gMnb1PGY)
+
+    * [Shared Drive](https://drive.google.com/drive/folders/1fKGBeS1c74wOH9bjZdr6cvwnFih9lDww) for workstream collateral
+    * [GitHub repository](https://github.com/[opencomputeproject/ocp-hm-system-gpu-management)
 
 * Participate in the discussion on the mailing list: 
     * Post: send mail to ocp-system-gpu-mgmt@OCP-All.groups.io
     * Subscribe: send mail to ocp-system-gpu-mgmt+subscribe@OCP-All.groups.io
     * Unsubscribe: send mail to ocp-system-gpu-mgmt+unsubscribe@OCP-All.groups.io
 
-* [Shared Drive](https://drive.google.com/drive/folders/1fKGBeS1c74wOH9bjZdr6cvwnFih9lDww) for workstream collateral
-
 # Presentations & Other Documents
 
 Working Documents
-* [Proposed Deliverable and Other Activities](https://drive.google.com/file/d/1vwNvvwtzItDk5yJ7cXvShbBB3iuTNq5Q)
+* [GPU Profile v1.0](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/tree/master/gpu)
+* [System GPU Management Specification v0.1 (draft)](https://github.com/opencomputeproject/ocp-hm-system-gpu-management/blob/spec/docs/System_GPU_Specification_v0.1.md)
 
 # Past Meeting Recordings
-* Aug 21, 2025 [Recording](https://drive.google.com/file/d/1xiItoXjkNPtokzsNXvIPgYfWdl6Jhq-Q), [Charter presentation](https://drive.google.com/file/d/1vwNvvwtzItDk5yJ7cXvShbBB3iuTNq5Q)
-* Aug 28, 2025 [Recording](https://drive.google.com/file/d/1R_LDwvk2_OXMn3Z3yLumNY3BQJtFtXw2)
+* Sep 26, 2025 [Recording](https://drive.google.com/file/d/1PLXY-dGmoPN9QTFe9m-AOrRrSL9HnxCU)
 * Sep 12, 2025 [Recording](https://drive.google.com/file/d/1RYebrRPJlF23fEY54BkiCWsYaicSNC4-)
+* Aug 28, 2025 [Recording](https://drive.google.com/file/d/1R_LDwvk2_OXMn3Z3yLumNY3BQJtFtXw2)
+* Aug 21, 2025 [Recording](https://drive.google.com/file/d/1xiItoXjkNPtokzsNXvIPgYfWdl6Jhq-Q), [Charter presentation](https://drive.google.com/file/d/1vwNvvwtzItDk5yJ7cXvShbBB3iuTNq5Q)
+
