@@ -32,15 +32,12 @@ This workstream is part of the [OCP Hardware Management Project](https://www.ope
 * Collaborate closely with HyperScale GPU Management to establish Redfish standards for telemetry, firmware updates, and RAS
 
 # Get Involved
-
 * Attend the workstream meetings
     * [Calendar](https://ocp-all.groups.io/g/ocp-system-gpu-mgmt/calendar) - bi-weekly, Friday 11am PT
     * Zoom meeting link - https://opencompute-org.zoom.us/j/88457008756?pwd=B1xywpEYGLhdTFw87tqI7S9NsHCW3b.1
     * [Agenda and Minutes](https://docs.google.com/document/d/1FiGwwh6C9jspWVI69tNYhUpJBRzfavfJn7_gMnb1PGY)
-
     * [Shared Drive](https://drive.google.com/drive/folders/1fKGBeS1c74wOH9bjZdr6cvwnFih9lDww) for workstream collateral
     * [GitHub repository](https://github.com/[opencomputeproject/ocp-hm-system-gpu-management)
-
 * Participate in the discussion on the mailing list: 
     * Post: send mail to ocp-system-gpu-mgmt@OCP-All.groups.io
     * Subscribe: send mail to ocp-system-gpu-mgmt+subscribe@OCP-All.groups.io
@@ -55,6 +52,8 @@ Working Documents
     * Add comments in the 'Conversation' tab or 'Files Changed' tab.  In the 'Files Changed' display, click the "+" on the line where you want to insert a comment.
 
 # Past Meeting Recordings
+* Oct 24, 2025 [Recording](https://drive.google.com/file/d/11smxuOteEDyfDWznoXT3WlKvGN1IQn4N), [presentation](https://drive.google.com/file/d/1FEhGhdE7C4akuoFbX2u1zVV0_7dIuCBd)
+* Oct 10, 2025 - no meeting
 * Sep 26, 2025 [Recording](https://drive.google.com/file/d/1PLXY-dGmoPN9QTFe9m-AOrRrSL9HnxCU)
 * Sep 12, 2025 [Recording](https://drive.google.com/file/d/1RYebrRPJlF23fEY54BkiCWsYaicSNC4-)
 * Aug 28, 2025 [Recording](https://drive.google.com/file/d/1R_LDwvk2_OXMn3Z3yLumNY3BQJtFtXw2)
