@@ -52,7 +52,8 @@ Working Documents
     * Add comments in the 'Conversation' tab or 'Files Changed' tab.  In the 'Files Changed' display, click the "+" on the line where you want to insert a comment.
 
 # Past Meeting Recordings
-* Dec 5, 2025 - [Recording](https://drive.google.com/file/d/1Q9HN1OJpLpPgA-w4wraoddKOrmw3DdMi/view?usp=drive_link)
+* Jan 16, 2026 - [Recording](https://drive.google.com/file/d/172DwnwYlALy_T-pRwwE8qzfi0Kkh2KLT), [presentation](https://drive.google.com/file/d/1J3qZrniYwXt3-Ly0VIEEcjdS_ee18ZDF)
+* Dec 5, 2025 - [Recording](https://drive.google.com/file/d/1Q9HN1OJpLpPgA-w4wraoddKOrmw3DdMi)
 * Nov 21, 2025 - no meeting
 * Nov 7, 2025 [Recording](https://drive.google.com/file/d/1zMx3RiPXVM58rm0YwyQ93m2DGb8bTq-6)
 * Oct 24, 2025 [Recording](https://drive.google.com/file/d/11smxuOteEDyfDWznoXT3WlKvGN1IQn4N), [presentation](https://drive.google.com/file/d/1FEhGhdE7C4akuoFbX2u1zVV0_7dIuCBd)
