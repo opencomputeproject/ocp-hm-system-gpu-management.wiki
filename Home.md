@@ -53,6 +53,7 @@ Working Documents
 
 # Past Meeting Recordings
 
+* Feb 20, 2026 - [Recording](https://drive.google.com/file/d/1s3q2VKpNT_HOq19kSbEmOVh251w33enZ)
 * Feb 13, 2026 - [Recording](https://drive.google.com/file/d/1JJJ9DSMZfgbduv8KJ2uRlrNKb-3WfmVx)
 * Jan 30, 2026 - [Recording](https://drive.google.com/file/d/1_1Lv0C_CejXs9-phSfAquJW8C5hnaky2)
 * Jan 16, 2026 - [Recording](https://drive.google.com/file/d/172DwnwYlALy_T-pRwwE8qzfi0Kkh2KLT), [Message Registry Feedback](https://drive.google.com/file/d/1J3qZrniYwXt3-Ly0VIEEcjdS_ee18ZDF)
