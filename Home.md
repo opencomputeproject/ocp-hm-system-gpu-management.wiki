@@ -53,6 +53,7 @@ Working Documents
 
 # Past Meeting Recordings
 
+* Jun 08, 2026 - {Recording](https://drive.google.com/file/d/1Leq9U9sYF2PO-PxcXy5Uj4reIO-75a3l)
 * Apr 24, 2026 - no meeting
 * Apr 17, 2026 - [Recording](https://drive.google.com/file/d/1l4cKXjojLNLPImDorT9_UrrLSDuDSUFq)
 * Mar 27, 2026 - [Recording](https://drive.google.com/file/d/1386ec8NxC_W3C-Yi5qpumW5PjIBV7xb4)
@@ -62,7 +63,7 @@ Working Documents
 * Feb 13, 2026 - [Recording](https://drive.google.com/file/d/1JJJ9DSMZfgbduv8KJ2uRlrNKb-3WfmVx)
 * Jan 30, 2026 - [Recording](https://drive.google.com/file/d/1_1Lv0C_CejXs9-phSfAquJW8C5hnaky2)
 * Jan 16, 2026 - [Recording](https://drive.google.com/file/d/172DwnwYlALy_T-pRwwE8qzfi0Kkh2KLT), [Message Registry Feedback](https://drive.google.com/file/d/1J3qZrniYwXt3-Ly0VIEEcjdS_ee18ZDF)
-* Dec 5, 2025 - [Recording](https://drive.google.com/file/d/1Q9HN1OJpLpPgA-w4wraoddKOrmw3DdMi)
+* Dec 05, 2025 - [Recording](https://drive.google.com/file/d/1Q9HN1OJpLpPgA-w4wraoddKOrmw3DdMi)
 * Nov 21, 2025 - no meeting
 * Nov 7, 2025 [Recording](https://drive.google.com/file/d/1zMx3RiPXVM58rm0YwyQ93m2DGb8bTq-6)
 * Oct 24, 2025 [Recording](https://drive.google.com/file/d/11smxuOteEDyfDWznoXT3WlKvGN1IQn4N), [Message Registry](https://drive.google.com/file/d/1FEhGhdE7C4akuoFbX2u1zVV0_7dIuCBd)
