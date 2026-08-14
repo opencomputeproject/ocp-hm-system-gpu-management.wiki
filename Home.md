@@ -53,6 +53,8 @@ Working Documents
 
 # Past Meeting Recordings
 
+The meeting recording are available on a YouTube [playlist](https://www.youtube.com/watch?v=bZw_7KF7WCE&list=PLEHH3Q2ev9Yw)
+
 * Jul 17, 2026 - [Recording](https://www.youtube.com/watch?v=Zx5SBQKok7g)
 * Jul 03, 2026 - no meeting
 * Jun 19, 2026 - no meeting
