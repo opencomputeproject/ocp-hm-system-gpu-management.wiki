@@ -10,7 +10,7 @@ This workstream is part of the [OCP Hardware Management Project](https://www.ope
 
 # Workstream Leadership
 * [Hari Ramachandran](mailto:hari.ramachandran@ocproject.net) (Microsoft)
-* [John Leung](mailto:john.leung@ocproject.net) (Intel)
+* [Jeff Hilland](mailto:jeff.hilland@ocproject.net) (Intel)
 
 # Charter
 
