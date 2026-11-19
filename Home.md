@@ -37,7 +37,7 @@ This workstream is part of the [OCP Hardware Management Project](https://www.ope
     * Zoom meeting link - https://opencompute-org.zoom.us/j/88457008756?pwd=B1xywpEYGLhdTFw87tqI7S9NsHCW3b.1
     * [Agenda and Minutes](https://docs.google.com/document/d/1FiGwwh6C9jspWVI69tNYhUpJBRzfavfJn7_gMnb1PGY)
     * [Shared Drive](https://drive.google.com/drive/folders/1fKGBeS1c74wOH9bjZdr6cvwnFih9lDww) for workstream collateral
-    * [GitHub repository](https://github.com/[opencomputeproject/ocp-hm-system-gpu-management)
+    * [GitHub repository](https://github.com/opencomputeproject/ocp-hm-system-gpu-management)
 * Participate in the discussion on the mailing list: 
     * Post: send mail to ocp-system-gpu-mgmt@OCP-All.groups.io
     * Subscribe: send mail to ocp-system-gpu-mgmt+subscribe@OCP-All.groups.io
