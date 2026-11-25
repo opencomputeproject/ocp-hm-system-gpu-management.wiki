@@ -55,6 +55,7 @@ Working Documents
 
 Some of the meeting recordings are available on a YouTube [playlist](https://www.youtube.com/watch?v=bZw_7KF7WCE&list=PLEHH3Q2ev9Yw)
 
+* Nov 20, 2026 - [Recording](https://youtu.be/tvisuP0B3t4?si=E0JRXVBHl-EKl9UV)
 * Nov 06, 2026 - [Recording](https://youtu.be/vD2VXKDfizA?si=HRDU71dSJr9fXSxI)
 * Sep 25, 2026 - [Recording](https://youtu.be/rm0Td23Maow?si=alXA0Tjva1C5gvKd)
 * Sep 11, 2026 - [Recording](https://youtu.be/1A3kOMRnItM?si=ikXpsb1lxrWf01ID)
